@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Gallery</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0f0f0f;
+            color: #fff;
+            padding: 2rem;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .project-card {
+            background: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #333;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+        }
+        
+        .screenshot-container {
+            position: relative;
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            background: #000;
+        }
+        
+        .screenshot-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .project-info {
+            padding: 1.5rem;
+        }
+        
+        .project-info h2 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .project-info a {
+            color: #667eea;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 0.5rem;
+            margin-right: 1rem;
+        }
+        
+        .project-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .links {
+            margin-top: 0.5rem;
+        }
+        
+        .submitted-date {
+            color: #888;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+        
+        .update-info {
+            text-align: center;
+            color: #666;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <h1>Demo Gallery</h1>
+    
+    <div class="gallery">
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302436_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>kirilbud</h2>
+                <div class="links">
+                    <a href="https://kirilbud.github.io/cmpm-121-D3-Mae-Saltz.git" target="_blank">View Demo →</a>
+                    <a href="https://github.com/kirilbud/cmpm-121-D3-Mae-Saltz.git" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302533_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Smoopiz</h2>
+                <div class="links">
+                    <a href="https://Smoopiz.github.io/D3-Game" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Smoopiz/D3-Game" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302487_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>RTalaro</h2>
+                <div class="links">
+                    <a href="https://RTalaro.github.io/CMPM-121-Fuse-Me" target="_blank">View Demo →</a>
+                    <a href="https://github.com/RTalaro/CMPM-121-Fuse-Me/" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302452_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Neko12138</h2>
+                <div class="links">
+                    <a href="https://Neko12138.github.io/D3-World-of-Bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Neko12138/D3-World-of-Bits" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[warning] Geolocation error: GeolocationPositionError</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302437_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>kaitlyn-png</h2>
+                <div class="links">
+                    <a href="https://kaitlyn-png.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/kaitlyn-png/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302466_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>laihco</h2>
+                <div class="links">
+                    <a href="https://laihco.github.io/cmpm121-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/laihco/cmpm121-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302458_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>TheSkyIsForward2</h2>
+                <div class="links">
+                    <a href="https://TheSkyIsForward2.github.io/CMPM121_D3WorldOfBits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/TheSkyIsForward2/CMPM121_D3WorldOfBits" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302464_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Melissa21-R</h2>
+                <div class="links">
+                    <a href="https://Melissa21-R.github.io/D3WorldOfBits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Melissa21-R/D3WorldOfBits" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302552_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Hsaulat729</h2>
+                <div class="links">
+                    <a href="https://Hsaulat729.github.io/CMPM-121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Hsaulat729/CMPM-121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (6)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] [INV] Inventory: null
+[log] [GRID] === REDRAW START ===
+[log] [GRID] Visible VISUAL range {i: -7, j: -11} {i: 6, j: 10}
+[log] [GRID] Drawn cells: 384
+[log] [GRID] Tokens shown: 67
+[log] [GRID] === REDRAW END ===</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302451_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>blvance</h2>
+                <div class="links">
+                    <a href="https://blvance.github.io/cmpm-121-f25-BrodyVance_D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/blvance/cmpm-121-f25-BrodyVance_D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302471_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>mrpoopers</h2>
+                <div class="links">
+                    <a href="https://mrpoopers.github.io/D3rich" target="_blank">View Demo →</a>
+                    <a href="https://github.com/mrpoopers/D3rich" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302478_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>melikestuff</h2>
+                <div class="links">
+                    <a href="https://melikestuff.github.io/CMPM121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/melikestuff/CMPM121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302484_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>kljeung</h2>
+                <div class="links">
+                    <a href="https://kljeung.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/kljeung/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302515_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Kalisone</h2>
+                <div class="links">
+                    <a href="https://Kalisone.github.io/CMPM-121-D3-etmorelo" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Kalisone/CMPM-121-D3-etmorelo" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302553_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>emart149</h2>
+                <div class="links">
+                    <a href="https://emart149.github.io/CMPM-121-F25-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/emart149/CMPM-121-F25-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302528_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>EdwardGarciaGD</h2>
+                <div class="links">
+                    <a href="https://EdwardGarciaGD.github.io/CMPM_121_F25_World_of_Bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/EdwardGarciaGD/CMPM_121_F25_World_of_Bits" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302501_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>aumai-ucsc</h2>
+                <div class="links">
+                    <a href="https://aumai-ucsc.github.io/Aaron-Mai-D3-World-of-Bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/aumai-ucsc/Aaron-Mai-D3-World-of-Bits" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302479_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>al-wen</h2>
+                <div class="links">
+                    <a href="https://al-wen.github.io/CMPM121-f25-alwen-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/al-wen/CMPM121-f25-alwen-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302545_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>dfang10</h2>
+                <div class="links">
+                    <a href="https://dfang10.github.io/D3-World-of-Bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/dfang10/D3-World-of-Bits" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] Button movement started</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302497_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>N1ckD1ec</h2>
+                <div class="links">
+                    <a href="https://N1ckD1ec.github.io/D3-World-of-Bits.git" target="_blank">View Demo →</a>
+                    <a href="https://github.com/N1ckD1ec/D3-World-of-Bits.git" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302442_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>kaushikrajarathinam</h2>
+                <div class="links">
+                    <a href="https://kaushikrajarathinam.github.io/d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/kaushikrajarathinam/d3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302434_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>adegan1</h2>
+                <div class="links">
+                    <a href="https://adegan1.github.io/cmpm121-world-of-bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/adegan1/cmpm121-world-of-bits" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[warning] GPS error: GeolocationPositionError</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302547_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>akiyamaethan</h2>
+                <div class="links">
+                    <a href="https://akiyamaethan.github.io/d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/akiyamaethan/d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302430_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>GabrielJAllen</h2>
+                <div class="links">
+                    <a href="https://GabrielJAllen.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/GabrielJAllen/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302512_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>acrmine</h2>
+                <div class="links">
+                    <a href="https://acrmine.github.io/cmpm-121-f25-design3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/acrmine/cmpm-121-f25-design3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302462_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>wendyzh05</h2>
+                <div class="links">
+                    <a href="https://wendyzh05.github.io/cmpm121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/wendyzh05/cmpm121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302472_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>romeomore</h2>
+                <div class="links">
+                    <a href="https://romeomore.github.io/D3-World-of-Bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/romeomore/D3-World-of-Bits/tree/main/src" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302510_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Andrew-232</h2>
+                <div class="links">
+                    <a href="https://Andrew-232.github.io/CMPM-121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Andrew-232/CMPM-121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] No saved state found, starting new game.</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302521_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Ericcccccai</h2>
+                <div class="links">
+                    <a href="https://Ericcccccai.github.io/CMPM-121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Ericcccccai/CMPM-121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302516_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>JaydenRRamirez</h2>
+                <div class="links">
+                    <a href="https://JaydenRRamirez.github.io/D3-JaydenRamirez" target="_blank">View Demo →</a>
+                    <a href="https://github.com/JaydenRRamirez/D3-JaydenRamirez" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302509_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Toad-Soup</h2>
+                <div class="links">
+                    <a href="https://Toad-Soup.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Toad-Soup/cmpm-121-f25-d3/tree/main" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302541_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>rahebgames</h2>
+                <div class="links">
+                    <a href="https://rahebgames.github.io/cmpm-121-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/rahebgames/cmpm-121-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302548_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jellyb3e</h2>
+                <div class="links">
+                    <a href="https://jellyb3e.github.io/cmpm-121-f25-d3-juliamanou" target="_blank">View Demo →</a>
+                    <a href="https://github.com/jellyb3e/cmpm-121-f25-d3-juliamanou" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302495_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>GabeGro</h2>
+                <div class="links">
+                    <a href="https://GabeGro.github.io/cmpm121-f25-BitQuest" target="_blank">View Demo →</a>
+                    <a href="https://github.com/GabeGro/cmpm121-f25-BitQuest" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302491_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>mdamdinb</h2>
+                <div class="links">
+                    <a href="https://mdamdinb.github.io/cmpm-120-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/mdamdinb/cmpm-120-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302443_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Illuminati-Cow</h2>
+                <div class="links">
+                    <a href="https://Illuminati-Cow.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Illuminati-Cow/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302534_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ngonza81</h2>
+                <div class="links">
+                    <a href="https://ngonza81.github.io/NathanG-CMPM121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/ngonza81/NathanG-CMPM121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302460_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>DylanAvila04</h2>
+                <div class="links">
+                    <a href="https://DylanAvila04.github.io/CMPM-D3_Dylan_Avila" target="_blank">View Demo →</a>
+                    <a href="https://github.com/DylanAvila04/CMPM-D3_Dylan_Avila" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302519_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>KupoDupo</h2>
+                <div class="links">
+                    <a href="https://KupoDupo.github.io/World-of-Bits-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/KupoDupo/World-of-Bits-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302518_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>MatthewPeters-swag</h2>
+                <div class="links">
+                    <a href="https://MatthewPeters-swag.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/MatthewPeters-swag/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (2)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302502_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>BeReyes1</h2>
+                <div class="links">
+                    <a href="https://BeReyes1.github.io/CMPM121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/BeReyes1/CMPM121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302524_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>inyoo403</h2>
+                <div class="links">
+                    <a href="https://inyoo403.github.io/D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/inyoo403/D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302536_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>JM704-m</h2>
+                <div class="links">
+                    <a href="https://JM704-m.github.io/cmpm-121-f25-D3-JefferyMei" target="_blank">View Demo →</a>
+                    <a href="https://github.com/JM704-m/cmpm-121-f25-D3-JefferyMei" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302432_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>htruccoUCSC</h2>
+                <div class="links">
+                    <a href="https://htruccoUCSC.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/htruccoUCSC/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302467_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Pl0the</h2>
+                <div class="links">
+                    <a href="https://Pl0the.github.io/cmpm-121-f25-d3-autmendo" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Pl0the/cmpm-121-f25-d3-autmendo" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302454_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>avamalino</h2>
+                <div class="links">
+                    <a href="https://avamalino.github.io/WorldOfBits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/avamalino/WorldOfBits" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302447_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>UriosteguiM12</h2>
+                <div class="links">
+                    <a href="https://UriosteguiM12.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/UriosteguiM12/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302529_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>JasonCho1112001</h2>
+                <div class="links">
+                    <a href="https://JasonCho1112001.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/JasonCho1112001/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[info] Classroom cell: {i: 0, j: 0} Total visible cells: 336</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302453_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>isschrack</h2>
+                <div class="links">
+                    <a href="https://isschrack.github.io/cmpm-121-D3-isschrack" target="_blank">View Demo →</a>
+                    <a href="https://github.com/isschrack/cmpm-121-D3-isschrack" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302523_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>afranso</h2>
+                <div class="links">
+                    <a href="https://afranso.github.io/D3-World-of-Bits-Franso" target="_blank">View Demo →</a>
+                    <a href="https://github.com/afranso/D3-World-of-Bits-Franso" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302480_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Stan-21</h2>
+                <div class="links">
+                    <a href="https://Stan-21.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Stan-21/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] No previous map data could be found</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302511_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Shpoodr</h2>
+                <div class="links">
+                    <a href="https://Shpoodr.github.io/D3-CMPM-121.git" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Shpoodr/D3-CMPM-121.git" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302461_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>mlau16</h2>
+                <div class="links">
+                    <a href="https://mlau16.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/mlau16/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302517_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>thuynh26</h2>
+                <div class="links">
+                    <a href="https://thuynh26.github.io/cmpm121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/thuynh26/cmpm121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] {i: -7, j: -11} {i: 6, j: 10}</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302448_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>fizhou</h2>
+                <div class="links">
+                    <a href="https://fizhou.github.io/cmpm-121-f25-d3-fiona" target="_blank">View Demo →</a>
+                    <a href="https://github.com/fizhou/cmpm-121-f25-d3-fiona" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302489_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>TwilightEch03s</h2>
+                <div class="links">
+                    <a href="https://TwilightEch03s.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/TwilightEch03s/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302522_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>PotatoJson</h2>
+                <div class="links">
+                    <a href="https://PotatoJson.github.io/CMPM-121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/PotatoJson/CMPM-121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302492_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>MatthewKin</h2>
+                <div class="links">
+                    <a href="https://MatthewKin.github.io/cmpm-121-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/MatthewKin/cmpm-121-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302520_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>anrmathe</h2>
+                <div class="links">
+                    <a href="https://anrmathe.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/anrmathe/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302530_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Shawn-Kramer</h2>
+                <div class="links">
+                    <a href="https://Shawn-Kramer.github.io/D3-World-of-Bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Shawn-Kramer/D3-World-of-Bits" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] Starting new game</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302463_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>t4ylo</h2>
+                <div class="links">
+                    <a href="https://t4ylo.github.io/cmpm-121-25-d3-taylorpearce" target="_blank">View Demo →</a>
+                    <a href="https://github.com/t4ylo/cmpm-121-25-d3-taylorpearce" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302549_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Selcomd</h2>
+                <div class="links">
+                    <a href="https://Selcomd.github.io/D3-Assignment" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Selcomd/D3-Assignment" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302473_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jnguy405</h2>
+                <div class="links">
+                    <a href="https://jnguy405.github.io/cmpm121-d3-JenaleeNguyen" target="_blank">View Demo →</a>
+                    <a href="https://github.com/jnguy405/cmpm121-d3-JenaleeNguyen" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (10)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()
+[log] Movement controls initialized: buttons, geolocation
+[log] No save data found
+[log] Setting default movement mode to geolocation
+[log] switchCtrl called with: geolocation
+[log] Available controls: [buttons, geolocation]
+[log] New control set: geolocation
+[log] Successfully switched to geolocation
+[log] Starting new game with geolocation...
+[error] Geolocation error: GeolocationPositionError</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302431_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>BHan2002</h2>
+                <div class="links">
+                    <a href="https://BHan2002.github.io/cpmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/BHan2002/cpmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[warning] Geolocation error: GeolocationPositionError</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302542_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>DaisyFragoso</h2>
+                <div class="links">
+                    <a href="https://DaisyFragoso.github.io/D3_cmpm121" target="_blank">View Demo →</a>
+                    <a href="https://github.com/DaisyFragoso/D3_cmpm121" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302475_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>QuestionMark-128</h2>
+                <div class="links">
+                    <a href="https://QuestionMark-128.github.io/AidenLe-D3-WorldofBits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/QuestionMark-128/AidenLe-D3-WorldofBits" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302469_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>InvinciblePyro</h2>
+                <div class="links">
+                    <a href="https://InvinciblePyro.github.io/Sam-Spivey-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/InvinciblePyro/Sam-Spivey-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302537_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>DannyHtin</h2>
+                <div class="links">
+                    <a href="https://DannyHtin.github.io/D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/DannyHtin/D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302474_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>NoahBaron05</h2>
+                <div class="links">
+                    <a href="https://NoahBaron05.github.io/CMPM121-WorldOfBits-NoahBaron" target="_blank">View Demo →</a>
+                    <a href="https://github.com/NoahBaron05/CMPM121-WorldOfBits-NoahBaron" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302494_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>aaychen313</h2>
+                <div class="links">
+                    <a href="https://aaychen313.github.io/cmpm121-f25-aaron-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/aaychen313/cmpm121-f25-aaron-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302482_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>fractalizes</h2>
+                <div class="links">
+                    <a href="https://fractalizes.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/fractalizes/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[warning] [ERROR] geolocation error: User denied Geolocation</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302503_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>AnBANSAL-cmpm</h2>
+                <div class="links">
+                    <a href="https://AnBANSAL-cmpm.github.io/Cmpm121-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/AnBANSAL-cmpm/Cmpm121-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302457_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Mani4141</h2>
+                <div class="links">
+                    <a href="https://Mani4141.github.io/D3-Game" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Mani4141/D3-Game" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302438_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>tcle103</h2>
+                <div class="links">
+                    <a href="https://tcle103.github.io/cmpm-121-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/tcle103/cmpm-121-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302531_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>mgembree</h2>
+                <div class="links">
+                    <a href="https://mgembree.github.io/cmpm-121-f25-d3-mattembree" target="_blank">View Demo →</a>
+                    <a href="https://github.com/mgembree/cmpm-121-f25-d3-mattembree" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302439_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>aegismichael4</h2>
+                <div class="links">
+                    <a href="https://aegismichael4.github.io/CMPM-121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/aegismichael4/CMPM-121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302468_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>artignanasekar</h2>
+                <div class="links">
+                    <a href="https://artignanasekar.github.io/cmpm121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/artignanasekar/cmpm121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">Page error: Cannot set properties of null (setting 'textContent')</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302506_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>BellaTheAlien</h2>
+                <div class="links">
+                    <a href="https://BellaTheAlien.github.io/cmpm-121-D3-NeilaMiranda" target="_blank">View Demo →</a>
+                    <a href="https://github.com/BellaTheAlien/cmpm-121-D3-NeilaMiranda" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302440_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>B0Toby</h2>
+                <div class="links">
+                    <a href="https://B0Toby.github.io/CMPM-121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/B0Toby/CMPM-121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302459_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Noah2271</h2>
+                <div class="links">
+                    <a href="https://Noah2271.github.io/cmpm-121-d3-nbilledo" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Noah2271/cmpm-121-d3-nbilledo" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302540_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ThatGuyIain</h2>
+                <div class="links">
+                    <a href="https://ThatGuyIain.github.io/cmpm-121-World-of-Bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/ThatGuyIain/cmpm-121-World-of-Bits/blob/main/src/main.ts" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302441_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jaredNussbaum</h2>
+                <div class="links">
+                    <a href="https://jaredNussbaum.github.io/d3-world-of-bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/jaredNussbaum/d3-world-of-bits/tree/main" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302493_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>TristanChenUCSC</h2>
+                <div class="links">
+                    <a href="https://TristanChenUCSC.github.io/d3-tristan" target="_blank">View Demo →</a>
+                    <a href="https://github.com/TristanChenUCSC/d3-tristan" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Geolocation error: GeolocationPositionError</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302513_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>DevinL04</h2>
+                <div class="links">
+                    <a href="https://DevinL04.github.io/D3-World-of-Bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/DevinL04/D3-World-of-Bits" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[warning] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302449_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Wadswow</h2>
+                <div class="links">
+                    <a href="https://Wadswow.github.io/AddingLife" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Wadswow/AddingLife" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302496_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ivli18</h2>
+                <div class="links">
+                    <a href="https://ivli18.github.io/CMPM121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/ivli18/CMPM121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302546_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Dominic-Um</h2>
+                <div class="links">
+                    <a href="https://Dominic-Um.github.io/D3DU" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Dominic-Um/D3DU/tree/main" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302507_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>AngelCasta34</h2>
+                <div class="links">
+                    <a href="https://AngelCasta34.github.io/cmpm-121-f25-d3-AngelCastaneda" target="_blank">View Demo →</a>
+                    <a href="https://github.com/AngelCasta34/cmpm-121-f25-d3-AngelCastaneda" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302544_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ArvinArbabi</h2>
+                <div class="links">
+                    <a href="https://ArvinArbabi.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/ArvinArbabi/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302485_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>rv-us</h2>
+                <div class="links">
+                    <a href="https://rv-us.github.io/cmpm-121-f25-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/rv-us/cmpm-121-f25-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302527_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>dstiscar</h2>
+                <div class="links">
+                    <a href="https://dstiscar.github.io/cmpm-121-f25-d3-dstiscar" target="_blank">View Demo →</a>
+                    <a href="https://github.com/dstiscar/cmpm-121-f25-d3-dstiscar" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[warning] ERROR(1): User denied Geolocation</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302450_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Keith-kida</h2>
+                <div class="links">
+                    <a href="https://Keith-kida.github.io/cmpm-121-f25-d3-keithkida" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Keith-kida/cmpm-121-f25-d3-keithkida" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302477_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>hjgong98</h2>
+                <div class="links">
+                    <a href="https://hjgong98.github.io/cmpm-121-f25-d3-hjgong" target="_blank">View Demo →</a>
+                    <a href="https://github.com/hjgong98/cmpm-121-f25-d3-hjgong" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (3)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] Switching to button movement
+[log] Button movement controller started
+[log] No saved game found</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302455_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Steppedcrown</h2>
+                <div class="links">
+                    <a href="https://Steppedcrown.github.io/WorldOfBits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/Steppedcrown/WorldOfBits" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302483_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>MCarri34</h2>
+                <div class="links">
+                    <a href="https://MCarri34.github.io/Deno3CMPM121" target="_blank">View Demo →</a>
+                    <a href="https://github.com/MCarri34/Deno3CMPM121" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302550_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>mydoot</h2>
+                <div class="links">
+                    <a href="https://mydoot.github.io/cmpm-121-d3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/mydoot/cmpm-121-d3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302532_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>AlphaAdira</h2>
+                <div class="links">
+                    <a href="https://AlphaAdira.github.io/D3_CMPM121" target="_blank">View Demo →</a>
+                    <a href="https://github.com/AlphaAdira/D3_CMPM121" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Geo error: GeolocationPositionError</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302539_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>TrueAppleOperation</h2>
+                <div class="links">
+                    <a href="https://TrueAppleOperation.github.io/World-of-Bits" target="_blank">View Demo →</a>
+                    <a href="https://github.com/TrueAppleOperation/World-of-Bits" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (11)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] Button movement controller initialized
+[log] Geolocation movement controller initialized
+[log] Button movement enabled
+[log] Switched to buttons movement
+[log] Movement UI updated: buttons
+[log] === Memory Statistics ===
+[log] Active Cells: 405
+[log] Modified Cells: 0
+[log] Flyweight Objects: 405
+[log] Memory Efficiency: 100.0%
+[log] =========================</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302490_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>tatemaguire</h2>
+                <div class="links">
+                    <a href="https://tatemaguire.github.io/CMPM121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/tatemaguire/CMPM121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302470_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>JoshuWoshua1</h2>
+                <div class="links">
+                    <a href="https://JoshuWoshua1.github.io/cmpm-121-f25-JoshuaKimPearson-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/JoshuWoshua1/cmpm-121-f25-JoshuaKimPearson-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302538_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>SophieDeGeorge</h2>
+                <div class="links">
+                    <a href="https://SophieDeGeorge.github.io/121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/SophieDeGeorge/121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (2)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302525_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>benho612</h2>
+                <div class="links">
+                    <a href="https://benho612.github.io/cmpm121-D3" target="_blank">View Demo →</a>
+                    <a href="https://github.com/benho612/cmpm121-D3" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302508_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Unknown</h2>
+                <div class="links">
+                    <a href="https://musical-parakeet-jjvr9p44g7v2jqxw.github.dev/" target="_blank">View Demo →</a>
+                    <a href="https://musical-parakeet-jjvr9p44g7v2jqxw.github.dev/" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/demo_56302514_0.png" alt="Demo Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>PastaChicken</h2>
+                <div class="links">
+                    <a href="https://PastaChicken.github.io/cmpm-121-f25-d3-AlfredoBarragan" target="_blank">View Demo →</a>
+                    <a href="https://github.com/PastaChicken/cmpm-121-f25-d3-AlfredoBarragan" target="_blank">Browse Code →</a>
+                </div>
+                
+            </div>
+        </div>
+
+    </div>
+    
+    <div class="update-info">
+        Last updated: November 21, 2025 at 02:41 PM
+    </div>
+</body>
+</html>
